@@ -60,3 +60,7 @@ Each harmony mode is a template of five slots defined by hue offset, saturation,
 ## License
 
 MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Fahri / riial.
+
+## Live demo
+
+https://cdn.statically.io/gh/Riial/mlh-palette-generator/main/index.html
